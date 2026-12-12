@@ -40,6 +40,13 @@ export function ShortcutGuide({ appUrl }: { appUrl: string }) {
           Add <strong>Text</strong>: <code>{link}</code> followed by the <em>URL Encoded Text</em> variable. Then add <strong>Open URLs</strong> with that Text.
         </li>
       </ol>
+      <h3>If it stops with "No Samples Found"</h3>
+      <ul class="steps">
+        <li>Shortcuts stops the whole run when one Health type has nothing to find, and says which type.</li>
+        <li>Check access: Health app, your picture, Privacy, Apps, Shortcuts, then turn on every type the Shortcut reads.</li>
+        <li>If you never record that type (for example Exercise Minutes or Heart Rate Variability without an Apple Watch), delete its steps and leave its key out of the Dictionary.</li>
+        <li>Types counted "today" can be empty just after midnight. Try again later in the day.</li>
+      </ul>
       <h3>2. Put it on your home screen</h3>
       <ol class="steps">
         <li>
